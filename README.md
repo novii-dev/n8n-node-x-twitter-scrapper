@@ -121,6 +121,7 @@ with the run's status message (enable **Continue On Fail** to keep the workflow 
 
 ## Changelog
 
+- **0.1.1** (2026-12-02): published from GitHub Actions with npm provenance; no code changes.
 - **0.1.0** (2026-12-02): all current Actor input fields; one n8n item per result (before, a single item with the results under keys "0", "1", ...); the Actor's example (prefill) values are no longer added to your input; failed runs now raise a clear error.
 
 ## Links

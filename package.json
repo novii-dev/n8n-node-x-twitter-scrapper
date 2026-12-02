@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-twitter-x-scraper",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "Scrape tweets from X (Twitter) by keyword, advanced search query, hashtag, profile, list or tweet URL, including replies to a tweet. Filter by date, language, engagement, media and verified authors. Get text, views, likes, retweets and author data. No login.",
 	"keywords": [
 		"n8n-community-node-package",
