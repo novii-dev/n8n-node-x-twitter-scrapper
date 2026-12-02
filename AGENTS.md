@@ -20,11 +20,16 @@ npm run dev        # local n8n at http://localhost:5678 with this node linked
 
 `<Class>.properties.ts` and `helpers/executeActor.ts` are generated from
 `scripts/functionTemplates/`; don't edit them by hand. To pick up a new input schema, generate a
-fresh copy from the template in a scratch directory and copy the node folder back:
+fresh copy from the patched template (branch `novi-xtdata-nodes` of the fork
+`novii-dev/n8n-nodes-apify-template`) in a scratch directory and copy the node folder back:
 
 ```bash
-ACTOR_ID=<id> PACKAGE_NAME=<this package name> npx tsx scripts/cli.ts   # in a clean template clone
+git clone -b novi-xtdata-nodes git@github.com-novii-dev:novii-dev/n8n-nodes-apify-template.git /tmp/tpl
+cd /tmp/tpl && npm install
+ACTOR_ID=<id> PACKAGE_NAME=<this package name> npx tsx scripts/cli.ts
 ```
+
+Changes to the generator go to that branch first, then into the node repos.
 
 Keep the class name (it is the n8n node type, so changing it breaks users' workflows) and bump
 `version` in `package.json` (minor for new or changed fields).
